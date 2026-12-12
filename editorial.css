@@ -1,0 +1,209 @@
+
+/* THE FASHION FRAME - EDITORIAL STYLE */
+
+:root {
+    --black: #171717;
+    --white: #FFFFFF;
+    --grey: #777777;
+    --light-grey: #F2F2F2;
+    --red: #A51C30;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--black);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+header {
+    background-color: var(--white);
+    padding: 30px 5%;
+    text-align: left;
+}
+
+header h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin: 5px 0;
+}
+
+header p {
+    color: var(--grey);
+}
+
+nav {
+    background-color: var(--white);
+    padding: 17px 10px;
+    text-align: center;
+    border-top: 1px solid #DDDDDD;
+    border-bottom: 1px solid #DDDDDD;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: var(--black);
+    text-decoration: none;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: var(--red);
+}
+
+main {
+    width: 92%;
+    max-width: 1250px;
+    margin: 30px auto;
+}
+
+section {
+    padding: 20px 0;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 27px;
+    text-align: left;
+    border-bottom: 2px solid var(--black);
+    padding-bottom: 12px;
+    text-transform: uppercase;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+article {
+    background-color: var(--white);
+    border: 1px solid #E5E5E5;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+article h3 {
+    margin-top: 10px;
+}
+
+article:hover {
+    border-color: var(--grey);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 10px 0;
+    text-align: center;
+}
+
+figcaption {
+    color: var(--grey);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+a {
+    color: var(--black);
+}
+
+a:hover {
+    color: var(--red);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #DDDDDD;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    background-color: var(--black);
+    color: var(--white);
+}
+
+tr:nth-child(even) {
+    background-color: var(--light-grey);
+}
+
+form {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #CCCCCC;
+}
+
+button, input[type="submit"], input[type="reset"] {
+    background-color: var(--black);
+    color: var(--white);
+    padding: 12px 22px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: var(--red);
+}
+
+iframe {
+    max-width: 100%;
+    border: none;
+}
+
+footer {
+    background-color: var(--black);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: var(--white);
+}
+
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
