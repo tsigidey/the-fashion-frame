@@ -747,3 +747,34 @@ footer a {
 header h1 {
     text-shadow: 2px 2px 4px #DDDDDD;
 }
+/* RESPONSIVE IMPROVEMENTS */
+/* Added December 16, 2026 */
+
+/* Navigation layout */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+nav a {
+    padding: 12px 14px;
+}
+
+/* Mobile improvements */
+@media (max-width: 700px) {
+    nav {
+        padding: 8px 5px;
+    }
+
+    nav a {
+        padding: 10px 8px;
+        font-size: 11px;
+    }
+
+    .hero img {
+        height: 260px;
+    }
+}
